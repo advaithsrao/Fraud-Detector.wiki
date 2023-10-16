@@ -31,3 +31,6 @@ Decision Tree,
 Random Forest)
 
 **11. Building an Enron POI (Person of Interest) identifier:** http://portfolio.exmachinalabs.ai/notebooks/Enron_POI_Identification.html 
+
+**12.: Identify Fraud from Enron Email:** https://github.com/AdmcCarthy/Identify_Fraud_from_Enron_Email#person-of-interest---label-to-be-predicted
+(The logistic regression combined with PCA and ANOVA feature selection offers an estimator which gives above 0.3 for both Precision and Recall)
