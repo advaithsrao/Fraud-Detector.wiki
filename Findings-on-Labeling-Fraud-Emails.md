@@ -2,7 +2,7 @@
 
 **2. Identifying Fraud from Enron Emails:** https://jkarakas.github.io/Identify-Fraud-from-Enron-Email/report.html
 
-**3. Fraudulent E-mail Corpus: ** https://www.kaggle.com/datasets/rtatman/fraudulent-email-corpus
+**3. Fraudulent E-mail Corpus:** https://www.kaggle.com/datasets/rtatman/fraudulent-email-corpus
 
 
 **4. enron dataset normalization script:** https://github.com/RutujChheda/Enron_Emails_Dataset_Processed/blob/main/Enron_Data_Normalization.ipynb
