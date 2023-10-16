@@ -1,4 +1,4 @@
-**1. enron dataset with labels: ** https://data.world/brianray/enron-email-dataset
+**1. enron dataset with labels:** https://data.world/brianray/enron-email-dataset
 ([How to read the labeled enron dataset categories?](https://datascience.stackexchange.com/questions/92341/how-to-read-the-labeled-enron-dataset-categories)
 
 **2. machine learning model that show people who may warrant additional scrutiny:** https://medium.com/analytics-vidhya/fraud-detection-in-the-enron-emails-786799234812
