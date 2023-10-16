@@ -10,3 +10,4 @@
 **5. phishing scam:** https://www.kaggle.com/code/aftabhussaincui/saba-phishing-email
 
 **6. Fraud Email Dataset:** https://www.kaggle.com/datasets/llabhishekll/fraud-email-dataset
+(use this dataset to train a model and get some fraud emails, contains less examples so cant use this as final dataset)
