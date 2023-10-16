@@ -11,3 +11,6 @@
 
 **6. Fraud Email Dataset:** https://www.kaggle.com/datasets/llabhishekll/fraud-email-dataset
 (use this dataset to train a model and get some fraud emails, contains less examples so cant use this as final dataset)
+
+**7. Phishing Email Data by Type:** https://www.kaggle.com/datasets/charlottehall/phishing-email-data-by-type
+(good but small dataset)
