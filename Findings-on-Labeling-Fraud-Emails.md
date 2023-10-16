@@ -7,4 +7,4 @@
 
 **4. enron dataset normalization script:** https://github.com/RutujChheda/Enron_Emails_Dataset_Processed/blob/main/Enron_Data_Normalization.ipynb
 
-**5. phishing scam: ** https://www.kaggle.com/code/aftabhussaincui/saba-phishing-email
+**5. phishing scam:** https://www.kaggle.com/code/aftabhussaincui/saba-phishing-email
