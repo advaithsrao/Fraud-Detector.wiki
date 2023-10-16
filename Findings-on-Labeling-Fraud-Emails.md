@@ -27,4 +27,4 @@ Logistic Regression,
 Decision Tree,
 Random Forest)
 
-**10. Enron POI Identification:** http://portfolio.exmachinalabs.ai/notebooks/Enron_POI_Identification.html 
+**10. Building an Enron POI (Person of Interest) identifier:** http://portfolio.exmachinalabs.ai/notebooks/Enron_POI_Identification.html 
