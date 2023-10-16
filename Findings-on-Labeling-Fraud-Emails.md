@@ -15,5 +15,14 @@
 **7. Phishing Email Data by Type:** https://www.kaggle.com/datasets/charlottehall/phishing-email-data-by-type
 (good but small dataset)
 
+
 **8.Identifying fraud from Enron e-mails:** https://www.kaggle.com/code/tsilveira/machine-learning-tutorial-enron-e-mails#Identifying-fraud-from-Enron-e-mails
 (conclusion: Naive Bayes Classifier is the best considered metrics (precision and recall) for POI in the testing data)
+
+**9.  Identify Fraud from Enron Email:** https://github.com/artem-oppermann/Udacity-Data-Analyst-Nanodegree-Projects/blob/master/Project%205-%20Machine%20Learning/Enron-Report.ipynb 
+(using algorithms including: 
+Gaussian Naive Bayes,
+Ada Boost,
+Logistic Regression,
+Decision Tree,
+Random Forest)
