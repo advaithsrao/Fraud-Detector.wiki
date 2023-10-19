@@ -28,21 +28,7 @@ poetry shell
 
 ## Load Enron Data
 
-**Step 1: Download Data from Enron Download URL**
-
-```shell
-https://www.cs.cmu.edu/~enron/enron_mail_20150507.tar.gz <- Download Data from this path
-```
-
-**Step 2: Unzip the folder to some path <path_to_enron> and reference the path in `config.ini`**
-
-```ini
-;in config file
-[data]
-enron = <path_to_enron>
-```
-
-**Step 3: Use `LoadEnron()` util function to load enron data into a dataframe**
+**Step 1: Use `LoadEnron()` util function to load enron data into a dataframe**
 
 ```python
 from utils.data_fetch import LoadEnronData
@@ -53,6 +39,9 @@ data = data_loader()
 #save data to csv
 data.to_csv('<path_to_save_enron_data>.csv', index=False, sep=',', lineterminator='\n')
 ```
+
+> **Note:** For the above `<path_to_save_enron_data.csv>, give the path `data/enron`, which is the recommended default path, but if you would like to save it in a different path and load it into a dataframe, then change the path in `config.ini -> [data][enron]`
+
 
 ## Run Preprocessing Pipeline
 
