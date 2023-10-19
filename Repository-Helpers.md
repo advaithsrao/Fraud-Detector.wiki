@@ -40,7 +40,7 @@ data = data_loader()
 data.to_csv('<path_to_save_enron_data>.csv', index=False, sep=',', lineterminator='\n')
 ```
 
-> **Note:** For the above `<path_to_save_enron_data.csv>, give the path `data/enron`, which is the recommended default path, but if you would like to save it in a different path and load it into a dataframe, then change the path in `config.ini -> [data][enron]`
+> **Note:** For the above `<path_to_save_enron_data.csv>`, give the path `data/enron`, which is the recommended default path, but if you would like to save it in a different path and load it into a dataframe, then change the path in `config.ini -> [data][enron]`
 
 
 ## Run Preprocessing Pipeline
