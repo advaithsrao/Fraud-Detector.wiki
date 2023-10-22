@@ -20,7 +20,7 @@ curl -sSL https://install.python-poetry.org | python3 - --git https://github.com
 
 ```shell
 # issue with sklearn and spacy dependancy - temp fix
-echo "SKLEARN_ALLOW_DEPRECATED_SKLEARN_PACKAGE_INSTALL=True" >> ~/.zshrc
+echo "export SKLEARN_ALLOW_DEPRECATED_SKLEARN_PACKAGE_INSTALL=True" >> ~/.zshrc
 
 source ~/.zshrc
 ```
