@@ -53,6 +53,16 @@ preprocessor = Preprocessor()
 clean_text = preprocessor(text)
 ```
 
+## Run Enron Labeler
+
+```python
+from detector.labeler import EnronLabeler
+
+labeler = EnronLabeler(data,needs_preprocessing = True)
+
+data = labeler()
+```
+
 ## Run a function in parallel jobs across different inputs
 
 ```python
