@@ -4,23 +4,34 @@
   - [Setup Environment](#setup-environment)
   - [Load Enron Data](#load-enron-data)
   - [Run Preprocessing Pipeline](#run-preprocessing-pipeline)
+  - [Run Enron Labeler](#run-enron-labeler)
   - [Run a function in parallel jobs across different inputs](#run-a-function-in-parallel-jobs-across-different-inputs)
+
 
 ## Setup Environment
 
 **Step 1: Install Poetry**
 
 ```shell
-pip3 install poetry
+curl -sSL https://install.python-poetry.org | python3 - --git https://github.com/python-poetry/poetry.git@master
 ```
 
-**Step 2: Install the Poetry Environment**
+**Step 2: Scikit Learn Package Dependency Issue fix(Temporary)**
+
+```shell
+# issue with sklearn and spacy dependancy - temp fix
+echo "SKLEARN_ALLOW_DEPRECATED_SKLEARN_PACKAGE_INSTALL=True" >> ~/.zshrc
+
+source ~/.zshrc
+```
+
+**Step 3: Install the Poetry Environment**
 
 ```shell
 poetry install
 ```
 
-**Step 3: Activate Poetry Shell**
+**Step 4: Activate Poetry Shell**
 
 ```shell
 poetry shell
