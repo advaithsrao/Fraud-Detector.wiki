@@ -2,10 +2,6 @@ Below is the number of times certain keywords showup in each topic
 
 
 **1. Topic 0:**
-* "color": 776 tikmes
-* "size": 620 times
-* "width": 589 times
-* "height": 544 times
 * "free": 74 times
 * "insurance": 81 times
 * "life": 50 times
