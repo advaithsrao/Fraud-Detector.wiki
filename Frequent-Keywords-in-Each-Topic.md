@@ -28,12 +28,13 @@ Below is the number of times certain keywords showup in each topic
 
 
 ### Topic 2:
-(frequent mentions of: lunch/dinner invitation, saving money, insurance
+(frequent mentions of: lunch/dinner invitation, saving money, insurance, university)
 * "sale": 517 times
 *  **"insurance"** : 92 times
 * "save": 211 times
 * "life insurance": 39 times
 * "free": 231 times
+*  **"university"** : 186 times
 * "lowest" 20 times ("lowest cost", "lowest price")
 * "prescri": 19 times ("prescription", "prescribe")
 *  **"lunch":**  64 times
@@ -41,5 +42,6 @@ Below is the number of times certain keywords showup in each topic
 * "invitation": 36 times
 * "dinner": 56 times
 
+### Topic 3:
 
 
