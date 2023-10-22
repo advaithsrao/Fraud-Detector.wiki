@@ -1,7 +1,7 @@
 Below is the number of times certain keywords showup in each topic
 
 
-**1. Topic 0:**
+** ### Topic 0:**
 * "free": 74 times
 *  **"insurance"** : 81 times
 * "life": 50 times
@@ -13,7 +13,7 @@ Below is the number of times certain keywords showup in each topic
 * "prescription": 10 times
 * "save": 35 times (example: save time, save money, save life insurance, etc)
 
-**2. Topic 1:**
+** Topic 1:**
 * "america": 150 times
 *  **"terror"** :49 times (terroist, terroism, etc)
 * "attack": 38 times
