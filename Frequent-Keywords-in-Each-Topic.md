@@ -1,7 +1,7 @@
 Below is the number of times certain keywords showup in each topic
 
 
-/n**1. Topic 0:**
+**1. Topic 0:**
 * "color": 776 tikmes
 * "size": 620 times
 * "width": 589 times
@@ -17,5 +17,5 @@ Below is the number of times certain keywords showup in each topic
 * "prescription": 10 times
 * "save": 35 times (example: save time, save money, save life insurance, etc)
 
-/n**2. Topic 1:**
+n**2. Topic 1:**
 * 
