@@ -15,9 +15,14 @@ Below is the number of times certain keywords showup in each topic
 ### Topic 1:
 * "america": 150 times
 *  **"terror"** :49 times (terroist, terroism, etc)
+* **"kill"** : 53 times
 * "attack": 38 times
 * "risk": 38 times
 * "rally": 37 times
 * "doctor": 15 times
 * "prescri": 12 times (prescription, prescribe)
+* "financial": 75 times
 
+
+### Topic 2:
+* 
