@@ -3,7 +3,7 @@ Below is the number of times certain keywords showup in each topic
 
 **1. Topic 0:**
 * "free": 74 times
-* "insurance": 81 times
+*  **"insurance"**: 81 times
 * "life": 50 times
 * "life insurance": 39 times
 * "player": 6 times
