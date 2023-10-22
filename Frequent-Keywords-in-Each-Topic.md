@@ -1,6 +1,7 @@
 Below is the number of times certain keywords showup in each topic
 
 ### Topic 0:  
+(insurance and saving money mentioned many times)
 * "free": 74 times
 *  **"insurance"** : 81 times
 * "life": 50 times
@@ -13,6 +14,7 @@ Below is the number of times certain keywords showup in each topic
 * "save": 35 times (example: save time, save money, save life insurance, etc)
 
 ### Topic 1:
+(a lot of emails related to terrorist attack)
 * "america": 150 times
 *  **"terror"** :49 times (terroist, terroism, etc)
 *  **"kill"** : 53 times
@@ -22,6 +24,7 @@ Below is the number of times certain keywords showup in each topic
 * "doctor": 15 times
 * "prescri": 12 times (prescription, prescribe)
 * "financial": 75 times
+* "money": 51 times
 
 
 ### Topic 2:
