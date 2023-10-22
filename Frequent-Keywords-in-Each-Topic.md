@@ -1,7 +1,7 @@
 Below is the number of times certain keywords showup in each topic
 
 ### Topic 0:  
-(insurance and saving money mentioned many times)
+("insurance" and "saving money" mentioned many times)
 * "free": 74 times
 *  **"insurance"** : 81 times
 * "life": 50 times
