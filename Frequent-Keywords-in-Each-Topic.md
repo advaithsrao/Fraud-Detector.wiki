@@ -17,5 +17,5 @@ Below is the number of times certain keywords showup in each topic
 * "prescription": 10 times
 * "save": 35 times (example: save time, save money, save life insurance, etc)
 
-n**2. Topic 1:**
+**2. Topic 1:**
 * 
