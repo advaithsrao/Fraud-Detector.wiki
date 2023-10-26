@@ -56,7 +56,7 @@ data['LoadSocEnggData']['Body'] = data['LoadSocEnggData']['Body'].swifter.apply(
 #Concatenate the 3 data sources into 1
 data = pd.concat(
     [
-        df for df in data_dict.values()
+        df for df in data.values()
     ], 
     axis=0, 
     ignore_index=True
