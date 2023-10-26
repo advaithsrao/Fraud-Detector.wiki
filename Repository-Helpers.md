@@ -16,22 +16,13 @@
 curl -sSL https://install.python-poetry.org | python3 - --git https://github.com/python-poetry/poetry.git@master
 ```
 
-**Step 2: Scikit Learn Package Dependency Issue fix(Temporary)**
-
-```shell
-# issue with sklearn and spacy dependancy - temp fix
-echo "export SKLEARN_ALLOW_DEPRECATED_SKLEARN_PACKAGE_INSTALL=True" >> ~/.zshrc
-
-source ~/.zshrc
-```
-
-**Step 3: Install the Poetry Environment**
+**Step 2: Install the Poetry Environment**
 
 ```shell
 poetry install
 ```
 
-**Step 4: Activate Poetry Shell**
+**Step 3: Activate Poetry Shell**
 
 ```shell
 poetry shell
