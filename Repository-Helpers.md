@@ -1,14 +1,15 @@
 # Repository Setup
 
 - [Repository Setup](#repository-setup)
-  - [Setup Environment](#setup-environment)
-  - [Load Enron Data](#load-enron-data)
+    - [Setup Repository](#setup-repository)
+    - [Load Preprocessed and Labeled Data from sources](#load-preprocessed-and-labeled-data-from-sources)
+  - [Load Only Enron Data](#load-only-enron-data)
   - [Run Preprocessing Pipeline](#run-preprocessing-pipeline)
   - [Run Enron Labeler](#run-enron-labeler)
   - [Run a function in parallel jobs across different inputs](#run-a-function-in-parallel-jobs-across-different-inputs)
 
 
-## Setup Environment
+### Setup Repository
 
 **Step 1: Install Poetry**
 
@@ -28,7 +29,37 @@ poetry install
 poetry shell
 ```
 
-## Load Enron Data
+### Load Preprocessed and Labeled Data from sources
+
+```python
+from utils.data_fetch import LoadEnronData, LoadPhishingData, LoadSocEnggData
+from detector.labeler import EnronLabeler
+from utils.cleanup import Preprocessor
+import swifter
+
+data = {
+    loader.__name__: loader().__call__() for loader in [LoadEnronData, LoadPhishingData, LoadSocEnggData]
+}
+
+#Run Enron Labeler
+data['LoadEnronData'] = EnronLabeler(data['LoadEnronData'], needs_preprocessing=True)()
+
+#Preprocess the other 2 datasets
+data['LoadPhishingData']['Body'] = data['LoadPhishingData']['Body'].swifter.apply(Preprocessor())
+data['LoadSocEnggData']['Body'] = data['LoadSocEnggData']['Body'].swifter.apply(Preprocessor())
+
+#Concatenate the 3 data sources into 1
+data = pd.concat(
+    [
+        df for df in data_dict.values()
+    ], 
+    axis=0, 
+    ignore_index=True
+)
+
+```
+
+## Load Only Enron Data
 
 **Step 1: Use `LoadEnron()` util function to load enron data into a dataframe**
 
