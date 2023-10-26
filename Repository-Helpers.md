@@ -1,15 +1,18 @@
 # Repository Setup
 
 - [Repository Setup](#repository-setup)
-    - [Setup Repository](#setup-repository)
-    - [Load Preprocessed and Labeled Data from sources](#load-preprocessed-and-labeled-data-from-sources)
-  - [Load Only Enron Data](#load-only-enron-data)
-  - [Run Preprocessing Pipeline](#run-preprocessing-pipeline)
-  - [Run Enron Labeler](#run-enron-labeler)
+  - [Setup Repository](#setup-repository)
+  - [Load Preprocessed and Labeled Data from sources](#load-preprocessed-and-labeled-data-from-sources)
+    - [Load Only Enron Data](#load-only-enron-data)
+    - [Run Preprocessing Pipeline](#run-preprocessing-pipeline)
+    - [Run Enron Labeler](#run-enron-labeler)
   - [Run a function in parallel jobs across different inputs](#run-a-function-in-parallel-jobs-across-different-inputs)
 
 
-### Setup Repository
+
+***
+
+## Setup Repository
 
 **Step 1: Install Poetry**
 
@@ -29,7 +32,9 @@ poetry install
 poetry shell
 ```
 
-### Load Preprocessed and Labeled Data from sources
+***
+
+## Load Preprocessed and Labeled Data from sources
 
 ```python
 from utils.data_fetch import LoadEnronData, LoadPhishingData, LoadSocEnggData
@@ -59,7 +64,9 @@ data = pd.concat(
 
 ```
 
-## Load Only Enron Data
+***
+
+### Load Only Enron Data
 
 **Step 1: Use `LoadEnron()` util function to load enron data into a dataframe**
 
@@ -76,7 +83,9 @@ data.to_csv('<path_to_save_enron_data>.csv', index=False, sep=',', lineterminato
 > **Note:** For the above `<path_to_save_enron_data.csv>`, give the path `data/enron/maildir/`, which is the recommended default path, but if you would like to save it in a different path and load it into a dataframe, then change the path in `config.ini -> [data][enron]`
 
 
-## Run Preprocessing Pipeline
+***
+
+### Run Preprocessing Pipeline
 
 ```python
 from utils.cleanup import Preprocessor
@@ -86,7 +95,9 @@ preprocessor = Preprocessor()
 clean_text = preprocessor(text)
 ```
 
-## Run Enron Labeler
+***
+
+### Run Enron Labeler
 
 ```python
 from detector.labeler import EnronLabeler
@@ -95,6 +106,8 @@ labeler = EnronLabeler(data,needs_preprocessing = True)
 
 data = labeler()
 ```
+
+***
 
 ## Run a function in parallel jobs across different inputs
 
