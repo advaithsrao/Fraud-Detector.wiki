@@ -26,10 +26,15 @@ curl -sSL https://install.python-poetry.org | python3 -
 poetry install
 ```
 
-> **Note:** If you face an issue of poetry hanging during installation (Specially on Ubuntu systems), do the below (Replace `bashrc` with `zshrc` in the command for macOS
+
+> **Note:** If you face an issue of poetry hanging during installation (Specially on Ubuntu systems), do the below
 > ```shell
-> echo 'export PATH="~/.local/bin:$PATH"' >> ~/.bashrc && echo 'export PYTHON_KEYRING_BACKEND=keyring.backends.null.Keyring' >> ~/.bashrc && > source ~/.bashrc
+> echo 'export PATH="~/.local/bin:$PATH"' >> ~/.bashrc
+> echo 'export PYTHON_KEYRING_BACKEND=keyring.backends.null.Keyring' >> ~/.bashrc
+> source ~/.bashrc
+> poetry install
 > ```
+
 
 **Step 3: Activate Poetry Shell**
 
