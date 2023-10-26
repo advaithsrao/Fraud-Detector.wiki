@@ -17,7 +17,7 @@
 **Step 1: Install Poetry**
 
 ```shell
-curl -sSL https://install.python-poetry.org | python3 - --git https://github.com/python-poetry/poetry.git@master
+curl -sSL https://install.python-poetry.org | python3 -
 ```
 
 **Step 2: Install the Poetry Environment**
@@ -25,6 +25,11 @@ curl -sSL https://install.python-poetry.org | python3 - --git https://github.com
 ```shell
 poetry install
 ```
+
+> **Note:** If you face an issue of poetry hanging during installation (Specially on Ubuntu systems), do the below
+> ```shell
+> echo 'export PATH="~/.local/bin:$PATH"' >> ~/.bashrc && echo 'export PYTHON_KEYRING_BACKEND=keyring.backends.null.Keyring' >> ~/.bashrc && > source ~/.bashrc
+> ```
 
 **Step 3: Activate Poetry Shell**
 
