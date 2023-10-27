@@ -1,6 +1,7 @@
 - [Load Preprocessed and Labeled Data from sources](#load-preprocessed-and-labeled-data-from-sources)
 - [Load Only Enron Data](#load-only-enron-data)
 - [Run Preprocessing Pipeline](#run-preprocessing-pipeline)
+- [Run Enron Labeler](#run-enron-labeler)
 
 
 ## Load Preprocessed and Labeled Data from sources
@@ -65,3 +66,13 @@ clean_text = preprocessor(text)
 ```
 
 ***
+
+## Run Enron Labeler
+
+```python
+from detector.labeler import EnronLabeler
+
+labeler = EnronLabeler(data,needs_preprocessing = True)
+
+data = labeler()
+```
