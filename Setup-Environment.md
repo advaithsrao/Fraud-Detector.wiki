@@ -1,13 +1,8 @@
-# Repository Setup
-
-- [Repository Setup](#repository-setup)
-  - [Setup Repository](#setup-repository)
-  - [Load Preprocessed and Labeled Data from sources](#load-preprocessed-and-labeled-data-from-sources)
-    - [Load Only Enron Data](#load-only-enron-data)
-    - [Run Preprocessing Pipeline](#run-preprocessing-pipeline)
-    - [Run Enron Labeler](#run-enron-labeler)
-  - [Run a function in parallel jobs across different inputs](#run-a-function-in-parallel-jobs-across-different-inputs)
-  - [Git Upload Large Files](#git-upload-large-files)
+- [Setup Repository](#setup-repository)
+  - [**Step 1: Install Poetry**](#step-1-install-poetry)
+  - [**Step 2: Install the Poetry Environment**](#step-2-install-the-poetry-environment)
+  - [**Fix poety hang issue**](#fix-poety-hang-issue)
+  - [**Step 3: Activate Poetry Shell**](#step-3-activate-poetry-shell)
 
 
 
@@ -15,18 +10,19 @@
 
 ## Setup Repository
 
-**Step 1: Install Poetry**
+### **Step 1: Install Poetry**
 
 ```shell
 curl -sSL https://install.python-poetry.org | python3 -
 ```
 
-**Step 2: Install the Poetry Environment**
+### **Step 2: Install the Poetry Environment**
 
 ```shell
 poetry install
 ```
 
+### **Fix poety hang issue**
 
 > **Note:** If you face an issue of poetry hanging during installation (Specially on Ubuntu systems), do the below
 > ```shell
@@ -37,7 +33,7 @@ poetry install
 > ```
 
 
-**Step 3: Activate Poetry Shell**
+### **Step 3: Activate Poetry Shell**
 
 ```shell
 poetry shell
