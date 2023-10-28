@@ -10,8 +10,8 @@
 
 ```python
 import pandas as pd
-from utils.data_fetch import LoadEnronData, LoadPhishingData, LoadSocEnggData
 from utils.cleanup import Preprocessor
+from detector.data_loader import LoadEnronData, LoadPhishingData, LoadSocEnggData
 from detector.labeler import EnronLabeler
 
 import swifter
