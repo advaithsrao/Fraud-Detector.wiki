@@ -7,6 +7,7 @@
 ## Load Preprocessed and Labeled Data from sources
 
 ```python
+import pandas as pd
 from utils.data_fetch import LoadEnronData, LoadPhishingData, LoadSocEnggData
 from detector.labeler import EnronLabeler
 from utils.cleanup import Preprocessor
