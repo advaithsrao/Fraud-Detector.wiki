@@ -6,11 +6,14 @@
 
 ## Load Preprocessed and Labeled Data from sources
 
+**The same steps can be found in scripts/load_data.py**
+
 ```python
 import pandas as pd
 from utils.data_fetch import LoadEnronData, LoadPhishingData, LoadSocEnggData
-from detector.labeler import EnronLabeler
 from utils.cleanup import Preprocessor
+from detector.labeler import EnronLabeler, sha256_hash
+
 import swifter
 
 data = {
@@ -24,6 +27,12 @@ data['LoadEnronData'] = EnronLabeler(data['LoadEnronData'], needs_preprocessing=
 data['LoadPhishingData']['Body'] = data['LoadPhishingData']['Body'].swifter.apply(Preprocessor())
 data['LoadSocEnggData']['Body'] = data['LoadSocEnggData']['Body'].swifter.apply(Preprocessor())
 
+#Note down source of data
+data['LoadEnronData']['Source'] = 'Enron'
+data['LoadPhishingData']['Source'] = 'Phishing'
+data['LoadSocEngg']['Source'] = 'Social Engineering'
+
+
 #Concatenate the 3 data sources into 1
 data = pd.concat(
     [
@@ -32,6 +41,11 @@ data = pd.concat(
     axis=0, 
     ignore_index=True
 )
+
+data['Mail_ID'] = data['Body'].swifter.apply(sha256_hash)
+
+#save data to csv
+data.to_csv('<path_to_save_data>.csv', index=False, sep=',', lineterminator='\n')
 
 ```
 
