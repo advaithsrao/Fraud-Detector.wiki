@@ -12,7 +12,7 @@
 import pandas as pd
 from utils.data_fetch import LoadEnronData, LoadPhishingData, LoadSocEnggData
 from utils.cleanup import Preprocessor
-from detector.labeler import EnronLabeler, sha256_hash
+from detector.labeler import EnronLabeler
 
 import swifter
 
@@ -27,11 +27,6 @@ data['LoadEnronData'] = EnronLabeler(data['LoadEnronData'], needs_preprocessing=
 data['LoadPhishingData']['Body'] = data['LoadPhishingData']['Body'].swifter.apply(Preprocessor())
 data['LoadSocEnggData']['Body'] = data['LoadSocEnggData']['Body'].swifter.apply(Preprocessor())
 
-#Note down source of data
-data['LoadEnronData']['Source'] = 'Enron'
-data['LoadPhishingData']['Source'] = 'Phishing'
-data['LoadSocEngg']['Source'] = 'Social Engineering'
-
 
 #Concatenate the 3 data sources into 1
 data = pd.concat(
@@ -42,7 +37,6 @@ data = pd.concat(
     ignore_index=True
 )
 
-data['Mail_ID'] = data['Body'].swifter.apply(sha256_hash)
 
 #save data to csv
 data.to_csv('<path_to_save_data>.csv', index=False, sep=',', lineterminator='\n')
