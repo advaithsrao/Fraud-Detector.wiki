@@ -50,7 +50,7 @@ data.to_csv('<path_to_save_data>.csv', index=False, sep=',', lineterminator='\n'
 **Step 1: Use `LoadEnron()` util function to load enron data into a dataframe**
 
 ```python
-from utils.data_fetch import LoadEnronData
+from detector.data_loader import LoadEnronData
 
 data_loader = LoadEnronData()
 data = data_loader()
