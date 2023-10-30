@@ -10,7 +10,7 @@
 
 ```python
 import pandas as pd
-from utils.cleanup import Preprocessor
+from detector.preprocessor import Preprocessor
 from detector.data_loader import LoadEnronData, LoadPhishingData, LoadSocEnggData
 from detector.labeler import EnronLabeler
 
@@ -67,7 +67,7 @@ data.to_csv('<path_to_save_enron_data>.csv', index=False, sep=',', lineterminato
 ## Run Preprocessing Pipeline
 
 ```python
-from utils.cleanup import Preprocessor
+from detector.preprocessor import Preprocessor
 
 preprocessor = Preprocessor()
 
