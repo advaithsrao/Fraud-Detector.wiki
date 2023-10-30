@@ -4,7 +4,7 @@
 - [Run Enron Labeler](#run-enron-labeler)
 
 
-## Load Preprocessed and Labeled Data from sources
+## Load Preprocessed and Labeled Data from all sources
 
 **The same steps can be found in scripts/load_data.py**
 
