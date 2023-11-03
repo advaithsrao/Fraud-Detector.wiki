@@ -4,7 +4,7 @@
 
 Kindly follow the relevant steps below for the experiment you would like to run
 
-> `**Note:**` Please make sure to setup everything before running the desired experiment. [Setup Steps](https://github.com/advaithsrao/Fraud-Detector/wiki/Setup-Environment)
+> `Note:` Please make sure to setup everything before running the desired experiment. [Setup Steps](https://github.com/advaithsrao/Fraud-Detector/wiki/Setup-Environment)
 
 ## RoBERTa model training
 
