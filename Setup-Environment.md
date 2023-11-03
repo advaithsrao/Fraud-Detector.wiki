@@ -39,8 +39,9 @@ poetry install
 poetry shell
 ```
 
-***
 
 ### **Step 4: Store weight and biases keys to env**
 
 Follow the steps [here](https://github.com/advaithsrao/Fraud-Detector/wiki/Integrate-weights-and-biases-api%E2%80%90key,-project-and-entity) to do so
+
+***
