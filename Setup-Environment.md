@@ -3,7 +3,7 @@
   - [**Step 2: Install the Poetry Environment**](#step-2-install-the-poetry-environment)
   - [**Fix poety hang issue**](#fix-poety-hang-issue)
   - [**Step 3: Activate Poetry Shell**](#step-3-activate-poetry-shell)
-
+  - [**Step 4: Store weight and biases keys to env**](#step-4-store-weight-and-biases-keys-to-env)
 
 
 ***
