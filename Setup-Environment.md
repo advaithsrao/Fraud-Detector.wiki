@@ -4,6 +4,7 @@
   - [**Fix poety hang issue**](#fix-poety-hang-issue)
   - [**Step 3: Activate Poetry Shell**](#step-3-activate-poetry-shell)
   - [**Step 4: Store weight and biases keys to env**](#step-4-store-weight-and-biases-keys-to-env)
+  - [**Step 5: For GPU-Specific Runs**](#step-5-for-gpu-specific-runs)
 
 
 ***
@@ -45,3 +46,11 @@ poetry shell
 Follow the steps [here](https://github.com/advaithsrao/Fraud-Detector/wiki/Integrate-weights-and-biases-api%E2%80%90key,-project-and-entity) to do so
 
 ***
+
+### **Step 5: For GPU-Specific Runs**
+
+If you are running the fraud detector on a GPU job, kindly run the below line to update torch for GPU. We will be using CUDA=11.8 version of the package, so kindly upgrade your CUDA version to 11.8. You can check your CUDA version using `nvcc --version`.
+
+```shell
+poetry run pip3 uninstall torch torchvision torchtext && poetry run pip3 install --no-cache-dir --force-reinstall torch==2.1.0+cu118 torchvision==0.16.0+cu118 torchtext -f https://download.pytorch.org/whl/torch_stable.html
+```
