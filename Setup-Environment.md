@@ -45,7 +45,6 @@ poetry shell
 
 Follow the steps [here](https://github.com/advaithsrao/Fraud-Detector/wiki/Integrate-weights-and-biases-api%E2%80%90key,-project-and-entity) to do so
 
-***
 
 ### **Step 5: For GPU-Specific Runs**
 
@@ -54,3 +53,5 @@ If you are running the fraud detector on a GPU job, kindly run the below line to
 ```shell
 poetry run pip3 uninstall torch torchvision torchtext && poetry run pip3 install --no-cache-dir --force-reinstall torch==2.1.0+cu118 torchvision==0.16.0+cu118 torchtext -f https://download.pytorch.org/whl/torch_stable.html
 ```
+
+***
