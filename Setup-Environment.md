@@ -51,7 +51,10 @@ Follow the steps [here](https://github.com/advaithsrao/Fraud-Detector/wiki/Integ
 If you are running the fraud detector on a GPU job, kindly run the below line to update torch for GPU. We will be using CUDA=11.8 version of the package, so kindly upgrade your CUDA version to 11.8. You can check your CUDA version using `nvcc --version`.
 
 ```shell
-poetry run pip3 uninstall torch torchvision torchtext && poetry run pip3 install --no-cache-dir --force-reinstall torch==2.1.0+cu118 torchvision==0.16.0+cu118 torchtext -f https://download.pytorch.org/whl/torch_stable.html
+poetry run pip3 uninstall scipy torch torchvision torchtext \
+&& poetry run pip3 install --force-reinstall --no-cache-dir scipy==1.11.3 \
+&& poetry run pip3 install --no-cache-dir --force-reinstall torch==2.1.0+cu118 torchvision==0.16.0+cu118 torchtext -f https://download.pytorch.org/whl/torch_stable.html
+
 ```
 
 ***
