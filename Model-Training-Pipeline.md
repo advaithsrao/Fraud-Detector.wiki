@@ -42,4 +42,7 @@ python3 -m pipelines.roberta_trainer --num_epochs 20 --batch_size 8 --num_labels
 sbatch <shell_file_from_step1>.sh
 ```
 
+> `Note:` You can use `squeue` to view the status of your SLURM batch run 
+
+
 ***
