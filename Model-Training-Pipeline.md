@@ -1,5 +1,5 @@
 - [Standalone RoBERTa model training](#standalone-roberta-model-training)
-- [SLURM RoBERTa model training](#slurm-roberta-model-training)
+- [SLURM RoBERTa model training for GPU](#slurm-roberta-model-training)
   - [Step 1: Create a shell script file to run using SLURM manager with the following contents](#step-1-create-a-shell-script-file-to-run-using-slurm-manager-with-the-following-contents)
   - [Step 2: Run the shell script using `sbatch`](#step-2-run-the-shell-script-using-sbatch)
 
@@ -20,7 +20,7 @@ poetry run python3 -m pipelines.roberta_trainer --num_epochs 40 --batch_size 128
 
 ***
 
-## SLURM RoBERTa model training
+## SLURM RoBERTa model training for GPU
 
 ### Step 1: Create a shell script file to run using SLURM manager with the following contents
 
