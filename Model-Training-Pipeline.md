@@ -1,5 +1,5 @@
 - [Standalone RoBERTa model training](#standalone-roberta-model-training)
-- [SLURM RoBERTa model training for GPU](#slurm-roberta-model-training)
+- [SLURM RoBERTa model training for GPU](#slurm-roberta-model-training-for-GPU)
   - [Step 1: Create a shell script file to run using SLURM manager with the following contents](#step-1-create-a-shell-script-file-to-run-using-slurm-manager-with-the-following-contents)
   - [Step 2: Run the shell script using `sbatch`](#step-2-run-the-shell-script-using-sbatch)
 
