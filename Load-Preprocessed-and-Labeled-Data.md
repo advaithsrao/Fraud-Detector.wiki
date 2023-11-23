@@ -1,7 +1,8 @@
-- [Load Preprocessed and Labeled Data from sources](#load-preprocessed-and-labeled-data-from-sources)
+- [Load Preprocessed and Labeled Data from all sources](#load-preprocessed-and-labeled-data-from-all-sources)
 - [Load Only Enron Data](#load-only-enron-data)
 - [Run Preprocessing Pipeline](#run-preprocessing-pipeline)
 - [Run Enron Labeler](#run-enron-labeler)
+- [Run Mismatch Labeler](#run-mismatch-labeler)
 
 
 ## Load Preprocessed and Labeled Data from all sources
@@ -83,6 +84,18 @@ clean_text = preprocessor(text)
 from detector.labeler import EnronLabeler
 
 labeler = EnronLabeler(data,needs_preprocessing = True)
+
+data = labeler()
+```
+
+***
+
+## Run Mismatch Labeler
+
+```python
+from detector.labeler import MismatchLabeler
+
+labeler = MismatchLabeler(data)
 
 data = labeler()
 ```
