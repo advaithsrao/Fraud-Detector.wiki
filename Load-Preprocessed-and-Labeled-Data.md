@@ -27,9 +27,6 @@ data['LoadEnronData'] = EnronLabeler(data['LoadEnronData'], needs_preprocessing=
 data['LoadPhishingData']['Body'] = data['LoadPhishingData']['Body'].swifter.apply(Preprocessor())
 data['LoadSocEnggData']['Body'] = data['LoadSocEnggData']['Body'].swifter.apply(Preprocessor())
 
-# Run Mismatch Labeler
-data = MismatchLabeler(data)()
-
 #Concatenate the 3 data sources into 1
 data = pd.concat(
     [
@@ -39,6 +36,8 @@ data = pd.concat(
     ignore_index=True
 )
 
+# Run Mismatch Labeler
+data = MismatchLabeler(data)()
 
 #save data to csv
 data.to_csv('<path_to_save_data>.csv', index=False, sep=',', lineterminator='\n')
