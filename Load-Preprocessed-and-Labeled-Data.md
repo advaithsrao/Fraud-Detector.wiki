@@ -12,7 +12,7 @@
 import pandas as pd
 from detector.preprocessor import Preprocessor
 from detector.data_loader import LoadEnronData, LoadPhishingData, LoadSocEnggData
-from detector.labeler import EnronLabeler
+from detector.labeler import EnronLabeler, MismatchLabeler
 
 import swifter
 
@@ -27,6 +27,8 @@ data['LoadEnronData'] = EnronLabeler(data['LoadEnronData'], needs_preprocessing=
 data['LoadPhishingData']['Body'] = data['LoadPhishingData']['Body'].swifter.apply(Preprocessor())
 data['LoadSocEnggData']['Body'] = data['LoadSocEnggData']['Body'].swifter.apply(Preprocessor())
 
+# Run Mismatch Labeler
+data = MismatchLabeler(data)()
 
 #Concatenate the 3 data sources into 1
 data = pd.concat(
