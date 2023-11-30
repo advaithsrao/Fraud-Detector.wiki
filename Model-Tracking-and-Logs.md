@@ -6,4 +6,5 @@
 | Northern Sunset 41 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/uitq9nq3?workspace=user-advaithrao) | Better SVM Gaussian + Word2Vec-300 baseline 2600 FPs Train Model run | 
 | Zesty Wood 58 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/m5fyal6z/overview?workspace=user-advaithrao) | SVM Gaussing + Word2Vec-300 with Augmentation |
 | Vital Pond 74 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/lim5735l/overview?workspace=user-advaithrao) | Test Distilbert Run |
-| Sunny Plant 76 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/15pvi1n1/overview?workspace=user-advaithrao) | Distilbert Run with Augmentation |
+| Sunny Plant 76 (BEST) | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/15pvi1n1/overview?workspace=user-advaithrao) | Pretrained DistilBERT Run with Augmentation |
+| Splendid Hill 80 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/eigptiza?workspace=user-advaithrao) | Pretrained RoBERTa Run with Augmentation |
