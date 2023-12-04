@@ -20,9 +20,7 @@
 ![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/4d42c80e-b3bd-4bed-b24c-c4bb52c25311)
 
 Horizontal Bar Graph:
-/n
-![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/917f7a6c-be48-4cf1-bf0a-555a782c9915)
+/n![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/917f7a6c-be48-4cf1-bf0a-555a782c9915)
 
 Vertical Bar Graph: 
-/n
-![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/70b72b82-0f47-4bc7-bb75-8a8af299c2cc)
+/n![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/70b72b82-0f47-4bc7-bb75-8a8af299c2cc)
