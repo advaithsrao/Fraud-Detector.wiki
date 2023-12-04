@@ -11,11 +11,16 @@
 ![Screenshot 2023-12-03 at 4 41 27 PM](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/1d32a9c5-8283-4fd8-8311-1843efdc55f2)
 
 
-![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/fbb73de3-c9a0-438d-8cc2-901e70c3d00c)
+![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/038b6e91-2261-4023-86ed-caa1af712540)
 
-![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/08383edc-5e3c-4944-90f0-8e702f9c8963)
+![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/c811806c-6d13-47c8-abe9-7468234fe320)
 
-![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/8c5bf83c-5b05-418d-8e9d-a7d753633e8e)
+![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/8b99943c-5511-420c-b7e6-5dd0f058151d)
 
-![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/3962bdad-2573-46b0-b038-352d274adce2)
+![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/4d42c80e-b3bd-4bed-b24c-c4bb52c25311)
 
+Horizontal Bar Graph: 
+![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/917f7a6c-be48-4cf1-bf0a-555a782c9915)
+
+Vertical Bar Graph:
+![image](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/70b72b82-0f47-4bc7-bb75-8a8af299c2cc)
