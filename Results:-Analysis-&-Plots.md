@@ -8,6 +8,8 @@
 
 **Splendid Hill 80 (Pretrained RoBERTa base Run with Augmentation)**
 
+<img width="850" alt="Screenshot 2023-12-05 at 12 09 16 AM" src="https://github.com/advaithsrao/Fraud-Detector/assets/120863699/d3e580f0-1bfb-48bb-89e1-b887e40c348d">
+
 ![all](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/55968d19-5a8c-4da5-91a2-d1a47ce70626)
 ![gold fraud](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/12c64947-60b5-4a91-83bf-c4b6743813be)
 ![sanity](https://github.com/advaithsrao/Fraud-Detector/assets/120863699/9ed2a5de-acf1-4acb-b5ff-7f50c59d6cbe)
