@@ -40,7 +40,34 @@ data = pd.concat(
 # Run Mismatch Labeler
 data = MismatchLabeler(data)()
 
-#save data to csv
+# Run Data Splits
+gold_fraud = pd.concat(
+    [
+        data[data['Source'] == 'Phishing Data'][data['Label'] == 1].head(500),
+        data[data['Source'] == 'Social Engineering Data'][data['Label'] == 1].head(500)
+    ],
+    axis=0,
+    ignore_index=True
+)
+gold_fraud['Split'] = 'Gold Fraud'
+
+# For sanity_set, take first 5000 emails with Sender-Type = 'Internal'
+sanity = data[
+    (data['Sender-Type'] == 'Internal') & (data['Source'] == 'Enron Data')
+].head(200000)
+sanity['Split'] = 'Sanity'
+
+# For train_set, take all data not in gold_fraud_set and sanity_set
+train = data[
+    ~data['Mail-ID'].isin(gold_fraud['Mail-ID']) & ~data['Mail-ID'].isin(sanity['Mail-ID'])
+]
+
+train['Split'] = 'Train'
+
+#Concat data sources
+data = pd.concat([gold_fraud, sanity, train], axis=0, ignore_index=True)
+
+#Save data to csv
 data.to_csv('<path_to_save_data>.csv', index=False, sep=',', lineterminator='\n')
 
 ```
