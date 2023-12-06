@@ -13,3 +13,5 @@
 | Flowing Yogurt 114 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/cis1imbj/overview?workspace=user-advaithrao) | `Differentially Private Random Forest Gini + Word2Vec-300` with Augmentation Model run |
 | Soft Serenity 121 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/d46arx8f/overview?workspace=user-advaithrao) | `Logistic Regression + Word2Vec-300` with Augmentation Model run |
 | Frosty Salad 118 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/kkacars7/overview?workspace=user-advaithrao) | `Differentially Private Logistic Regression + Word2Vec-300` with Augmentation Model run |
+| Whole Shape 124 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/in6egswu/overview?workspace=user-advaithrao) | `Naive Bayes + Word2Vec-300` with Augmentation Model run |
+| Efficient Frost 122 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/us61vax8/overview?workspace=user-advaithrao) | `Differentially Private Naive Bayes + Word2Vec-300` with Augmentation Model run |
