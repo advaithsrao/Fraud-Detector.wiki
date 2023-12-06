@@ -6,6 +6,9 @@
 | Northern Sunset 41 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/uitq9nq3?workspace=user-advaithrao) | Better SVM Gaussian + Word2Vec-300 baseline 2600 FPs Train Model run | 
 | Zesty Wood 58 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/m5fyal6z/overview?workspace=user-advaithrao) | SVM Gaussian + Word2Vec-300 with Augmentation |
 | Vital Pond 74 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/lim5735l/overview?workspace=user-advaithrao) | Test Distilbert Run |
-| Sunny Plant 76 (BEST) | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/15pvi1n1/overview?workspace=user-advaithrao) | Pretrained DistilBERT Run with Augmentation |
+| Sunny Plant 76 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/15pvi1n1/overview?workspace=user-advaithrao) | Pretrained DistilBERT Run with Augmentation |
 | Splendid Hill 80 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/eigptiza?workspace=user-advaithrao) | Pretrained RoBERTa base Run with Augmentation |
-| Lemon Elevator 104 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/gq2afppi?workspace=user-advaithrao) | Random Forest Gini + Word2Vec-300 Model run |
+| Lemon Elevator 104 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/gq2afppi?workspace=user-advaithrao) | Random Forest Gini + Word2Vec-300 with Augmentation Model run |
+| Flowing Yogurt 114 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/cis1imbj/overview?workspace=user-advaithrao) | Differentially Private Random Forest Gini + Word2Vec-300 with Augmentation Model run |
+| Soft Serenity 121 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/d46arx8f/overview?workspace=user-advaithrao) | Logistic Regression + Word2Vec-300 with Augmentation Model run |
+| Frosty Salad 118 | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/kkacars7/overview?workspace=user-advaithrao) | Differentially Private Logistic Regression + Word2Vec-300 with Augmentation Model run |
