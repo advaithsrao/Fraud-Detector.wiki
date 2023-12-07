@@ -15,4 +15,4 @@
 | Logistic Diff Privacy | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/lbuwpsnx/overview?workspace=user-advaithrao) | `Differentially Private Logistic Regression + Word2Vec-300` with Augmentation Model run |
 | Naive Bayes Base | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/js2jl1g5/overview?workspace=user-advaithrao) | `Naive Bayes + Word2Vec-300` with Augmentation Model run |
 | Naive Bayes Diff Privacy | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/6ltauavh?workspace=user-advaithrao) | `Differentially Private Naive Bayes + Word2Vec-300` with Augmentation Model run |
-| Bert Diff Privacy | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/u0fzh8ys?workspace=user-advaithrao) | `Differentially Private BERT base uncased` Run with Augmentation |
+| Bert Diff Privacy | [Link](https://wandb.ai/regressors/Fraud-Detector/runs/u0fzh8ys/overview?workspace=user-advaithrao) | `Differentially Private BERT base uncased` Run with Augmentation |
